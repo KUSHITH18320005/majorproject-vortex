@@ -1,0 +1,55 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enterprise SOC Dashboard</title><!-- ✅ Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- ✅ Tailwind CONFIG -->
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          bg: "#020617",
+          card: "#0f172a",
+          border: "#1e293b",
+          neon: "#8b5cf6"
+        },
+        boxShadow: {
+          glow: "0 0 15px #8b5cf6"
+        },
+
+        /* ✅ UPDATED ANIMATIONS */
+        animation: {
+          "spin-slow": "spin 8s linear infinite",
+          "flash": "flash 1s infinite",
+          "line": "lineMove 1s linear infinite"
+        },
+
+        /* ✅ UPDATED KEYFRAMES */
+        keyframes: {
+          flash: {
+            "0%, 100%": { opacity: "1" },
+            "50%": { opacity: "0.3" }
+          },
+          lineMove: {
+            "0%": { strokeDashoffset: "20" },
+            "100%": { strokeDashoffset: "0" }
+          }
+        }
+
+      }
+    }
+  }
+</script>
+
+  </head>  <body class="bg-bg text-white">
+    <div id="root"></div><!-- ✅ React Entry -->
+<script type="module" src="/src/main.jsx"></script>
+
+  </body>
+</html>
